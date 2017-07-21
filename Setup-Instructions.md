@@ -32,7 +32,9 @@
 
 * Sensor package
 
-` sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
+`sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
+
+`sudo reboot`
 
 ## Additional dependencies
 
