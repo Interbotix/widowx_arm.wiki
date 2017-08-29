@@ -58,7 +58,7 @@
 
 `git clone https://github.com/Interbotix/widowx_arm.git .`
 
-`git clone https://github.com/Interbotix/arbotix_ros.git -b turtlebot2i`
+`git clone https://github.com/Interbotix/arbotix_ros.git -b parallel_gripper`
 
 `cd ~/widowx_arm`
 
