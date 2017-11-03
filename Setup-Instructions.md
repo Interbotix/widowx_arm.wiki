@@ -1,5 +1,8 @@
 # Ubuntu 16.04
 
+## Install Dev branch of GTK 3 for compilers
+`sudo apt-get install build-essential libgtk-3-dev` 
+
 ## Install ROS Kinetic
 
 * http://wiki.ros.org/kinetic/Installation/Ubuntu
