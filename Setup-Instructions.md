@@ -1,7 +1,16 @@
-# Ubuntu 16.04
+# Ubuntu 16.04.4 LTS Desktop 32-Bit
 
-## Install Dev branch of GTK 3 for compilers
+* http://releases.ubuntu.com/16.04/
+
+* Allow updates and extras during install
+
+## Install prerequisites and clean up
+
 `sudo apt-get install build-essential libgtk-3-dev` 
+
+`sudo apt install git htop`
+
+`sudo apt remove libreoffice*`
 
 ## Install ROS Kinetic
 
@@ -15,7 +24,7 @@
 
 `sudo apt upgrade`
 
-`sudo apt install ros-kinetic-desktop`
+`sudo apt-get install ros-kinetic-desktop-full`
 
 `sudo rosdep init`
 
@@ -24,6 +33,8 @@
 `echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc`
 
 `source ~/.bashrc`
+
+`sudo apt-get install python-rosinstall python-rosinstall-generator python-wstool build-essential`
 
 ## RealSense ROS Package Install:
 
@@ -61,11 +72,13 @@
 
 `sudo udevadm control --reload-rules && udevadm trigger`
 
-`./scripts/patch-realsense-ubuntu-xenial.sh`
+`./scripts/patch-realsense-ubuntu-lts.sh`
+
+`./scripts/patch-uvcvideo-ubuntu-mainline.sh`
+
+`./scripts/patch-uvcvideo-16.04.simple.sh`
 
 ## Additional dependencies
-
-`sudo apt install git htop`
 
 `sudo apt install ros-kinetic-moveit ros-kinetic-pcl-ros`
 
@@ -90,6 +103,24 @@
 `cd ~/widowx_arm`
 
 `catkin_make`
+
+## Update to Kernel 4.12.0
+
+`sudo add-apt-repository ppa:teejee2008/ppa`
+
+`sudo apt-get update && sudo apt-get install ukuu`
+
+* Open Ukuu, select Kernel 4.12.0, and install using onscreen instructions
+
+## Test SR300 installation
+
+`realsense-viewer`
+
+* Wait for program to connect to Realsense Camera
+
+* Toggle Coded Light Depth Sensor and RGB Camera ON
+
+* Observe and be free, it is functional
 
 ## Test execution without additional sensors
 
